@@ -8,11 +8,11 @@ Turn this week's lecture into practice. Your team will agree on how to work, set
 
 **Team name:** SprintlyWorks-se &nbsp;&nbsp;&nbsp;&nbsp; **Section:** 9413-AY226
 
-**Date:** Nov 12, 2026
+**Date:** Dec. 12, 2026
 
 **Members:** 
 * Dela Cruz, Leinad Clark
-* Dichoso, Sophia Gwyneth
+* Dichoso, Sophia Gwyneth (@SophiaGwyneth) - Product Owner
 * Morante, Ron Zandro
 * Parane, Jocelyn B. (@jocelynparane)-Scrum Master
 
