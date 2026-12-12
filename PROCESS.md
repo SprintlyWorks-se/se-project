@@ -65,4 +65,4 @@ Risk the AI missed (team adds at least one): ______________________
 
 ### Privacy check (RA 10173)
 
-Will our app collect personal data? TEAM TO ANSWER. (Both ideas need user accounts, and Idea 2 also records who did which task. Write what we collect, why, and how we protect it.)
+Will our app collect personal data? TEAM TO ANSWER. (Both ideas need user accounts, and Idea 2 also records attendee names, contact details, and attendances. Write what we collect, why, and how we protect it.)

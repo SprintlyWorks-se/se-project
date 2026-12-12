@@ -1,8 +1,8 @@
-# Backlog Busters
+# SprintlyWorks
 
 BSCS 3213 / 3213L Software Engineering. Team project repository.
 
-**Project ideas (one will be chosen in Sprint 0):** (1) Reviewer / Flashcard & Quiz Web App, (2) Group Project Task & Contribution Tracker.
+**Project ideas (one will be chosen in Sprint 0):** (1) Reviewer / Flashcard & Quiz Web App, (2) Event Planning & Management System.
 
 See [TEAM.md](TEAM.md) for members, [PROCESS.md](PROCESS.md) for our process and risks, and [INTERVIEW.md](INTERVIEW.md) for user interview questions.
 
