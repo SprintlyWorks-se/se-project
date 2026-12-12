@@ -40,7 +40,7 @@ If delays and uneven workload are not caught early, teams risk falling apart clo
 
 | Issue title | Suggested assignee | Done when |
 |---|---|---|
-| Choose our project idea | Jocelyn  | Team votes, and a comment on the winning idea issue says it was chosen |
+| Choose our project idea | Jocelyn | Team votes, and a comment on the winning idea issue says it was chosen |
 | Plan user interviews | Sophia | A list of 2 to 3 real users to interview, with names and when |
 | Draft interview questions | Leinad | At least 8 questions saved in INTERVIEW.md |
 | Set sprint dates | Ron | Start and end dates for every sprint written in PROCESS.md |
