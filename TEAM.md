@@ -16,7 +16,7 @@ Turn this week's lecture into practice. Your team will agree on how to work, set
 * Morante, Ron Zandro (@moranteronzandro) - Developer, Sprint 1
 * Parane, Jocelyn B. (@jocelynparane) - Scrum Master, Sprint 1
 
-note: put the github username accounnt
+
 
 ## Team Working Agreement
 

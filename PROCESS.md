@@ -60,10 +60,24 @@ Risk the AI missed: Event cancellations or schedule changes may not reach regist
 
 | Top risk | How we reduce it |
 |---|---|
-| 1. TEAM TO CHOOSE | |
-| 2. TEAM TO CHOOSE | |
-| 3. TEAM TO CHOOSE | |
+| 1. Privacy and security of personal data (RA 10173). Idea 1 stores accounts and study data, and Idea 2 stores attendee names, emails and attendance records. | Collect only the data we need, hash passwords, limit who can see attendee and account data, and never commit passwords or personal data to the repo (as our Definition of Done requires). |
+| 2. Scope creep. Idea 1 could grow into AI quizzes and sharing, and Idea 2 into payments and chat. | The Product Owner keeps each sprint to core features (decks, flashcards and score tracking for Idea 1, or event creation, registration with capacity limits and QR check-in for Idea 2) and moves extra ideas to the backlog. |
+| 3. Users keep using their existing tools (Quizlet or Anki for Idea 1, Google Forms or spreadsheets for Idea 2). | Use our interviews to find where current tools fail, build the smallest version that fixes that, and get user feedback at every Sprint Review. |
 
 ### Privacy check (RA 10173)
 
-Will our app collect personal data? TEAM TO ANSWER. (Both ideas need user accounts, and Idea 2 also records attendee names, contact details, and attendances. Write what we collect, why, and how we protect it.)
+**Will our app collect personal data?** Yes. Both ideas need user accounts, and Idea 2 also records attendee information, so RA 10173 (Data Privacy Act) applies to our project.
+
+| | What we collect | Why we collect it |
+|---|---|---|
+| Both ideas | Name, email address, and password for each account | To let users sign up, log in, and keep their own data |
+| Idea 1 (Reviewer / Flashcard & Quiz Web App) | Decks, flashcards, quiz scores, and accuracy per topic | To save each student's study materials and show their progress |
+| Idea 2 (Event Planning & Management System) | Attendee names, contact details, event registrations, and attendance records | To register people, enforce event capacity, issue QR tickets, and record check-in |
+
+**How we protect it**
+- We collect only what each feature needs and nothing extra.
+- We store passwords as hashes, never as plain text.
+- We limit access: students see only their own decks and scores, and organizers see only the attendees of their own events.
+- We never commit passwords, tokens, or real personal data to the repo (this is part of our Definition of Done), and we use fake test data while building.
+- We tell users what we collect and why, and ask for their consent when they sign up.
+- We let users request correction or deletion of their data, and we do not share it with anyone outside the system.
