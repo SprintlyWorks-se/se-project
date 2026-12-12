@@ -13,7 +13,7 @@ Turn this week's lecture into practice. Your team will agree on how to work, set
 **Members:** 
 * Dela Cruz, Leinad Clark
 * Dichoso, Sophia Gwyneth (@SophiaGwyneth) - Product Owner
-* Morante, Ron Zandro
+* Morante, Ron Zandro (@moranteronzandro) - Developer
 * Parane, Jocelyn B. (@jocelynparane)-Scrum Master
 
 note: put the github username accounnt
