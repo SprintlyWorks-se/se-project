@@ -11,10 +11,10 @@ Turn this week's lecture into practice. Your team will agree on how to work, set
 **Date:** Dec. 12, 2026
 
 **Members:** 
-* Dela Cruz, Leinad Clark
+* Dela Cruz, Leinad Clark (@LeinadClark) - Developer, Sprint 1
 * Dichoso, Sophia Gwyneth (@SophiaGwyneth) - Product Owner
 * Morante, Ron Zandro (@moranteronzandro) - Developer
-* Parane, Jocelyn B. (@jocelynparane)-Scrum Master
+* Parane, Jocelyn B. (@jocelynparane) - Scrum Master
 
 note: put the github username accounnt
 
