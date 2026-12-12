@@ -23,7 +23,7 @@ See [TEAM.md](TEAM.md) for members, [PROCESS.md](PROCESS.md) for our process and
 - Scrum Master: Jocelyn Parane
 - Developers: Leinad Dela Cruz, Ron Morante
 
-Roles rotate every sprint: Jocelyn, then Ron, then Leinad, then Sophia (Product Owner), with the Scrum Master being the next person in the list.
+Roles rotate every sprint: Jocelyn, then Ron, then Leinad, then Sophia, with the Scrum Master being the next person in the list.
 
 ## Definition of Done
 
