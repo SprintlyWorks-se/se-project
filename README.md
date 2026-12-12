@@ -1,4 +1,4 @@
-# SprintlyWorks
+# SprintlyWorks-se
 
 BSCS 3213 / 3213L Software Engineering. Team project repository.
 
@@ -11,8 +11,8 @@ See [TEAM.md](TEAM.md) for members, [PROCESS.md](PROCESS.md) for our process and
 | Question | Our answer |
 |---|---|
 | Where do we talk? | Messenger group chat for quick updates, GitHub issues for tasks |
-| When do we meet? | Daily Scrum on chat every weekday by 9 PM, sprint meetings on lab day |
-| How fast do we reply? | Within 24 hours on school days |
+| When do we meet? | Daily Scrum on chat every weekday before 10:00 PM, sprint meetings on Discord |
+| How fast do we reply? | Within 30 mins to 1 hour on weekdays|
 | How do we decide? | Discuss, then majority vote. The Product Owner breaks ties on priorities. |
 | What if someone can't finish a task? | Tell the Scrum Master at least 2 days before the deadline |
 | What if someone stops contributing? | Team talks to them first, then tells the instructor |
