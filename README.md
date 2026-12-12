@@ -19,11 +19,11 @@ See [TEAM.md](TEAM.md) for members, [PROCESS.md](PROCESS.md) for our process and
 
 **Sprint 1 roles**
 
-- Product Owner: Jocelyn Parane
-- Scrum Master: Sophia Dichoso
-- Developers: Leinad Dela Ceuz, Ron Morante
+- Product Owner: Sophia Gwyneth Dichoso
+- Scrum Master: Jocelyn Parane
+- Developers: Leinad Dela Cruz, Ron Morante
 
-Roles rotate every sprint: Jocelyn, then Sophia, then Leinad, then Ron (Product Owner), with the Scrum Master being the next person in the list.
+Roles rotate every sprint: Jocelyn, then Ron, then Leinad, then Sophia (Product Owner), with the Scrum Master being the next person in the list.
 
 ## Definition of Done
 
