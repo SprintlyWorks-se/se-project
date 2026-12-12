@@ -38,10 +38,15 @@ Roles rotate every sprint: Jocelyn, then Ron, then Leinad, then Sophia, with the
 ## Team Reflection
 
 1. **Which Agile value will be hardest for us, and why?**
-   DRAFT: "Individuals and interactions over processes and tools" may be hardest because we work on different schedules and mostly talk by chat. We will need to meet on purpose, not only update each other.
+   "Individuals and interactions over processes and tools" may be hardest because we work on different schedules and mostly talk by chat. We will need to meet on purpose, not only update each other.
 
 2. **Which risk did the AI get wrong or exaggerate, and how did you know?**
-   TO WRITE AFTER THE RISK REVIEW: name one risk from PROCESS.md that the team marked Disagree, and explain how you checked it (for example, by asking a real officer).
+   The AI exaggerated the risk of poor internet connection or system
+   unavailability during an event for Idea 2. We marked it Disagree in
+   PROCESS.md because a venue's internet is outside our control, and our
+   events are school-sized, so a basic hosting plan should handle the
+   expected number of users. We checked this by looking at the usual
+   attendance of school events and the limits of our hosting option.
 
 3. **What will our Scrum Master do if a task is stuck in In Progress for too long?**
-   DRAFT: The Scrum Master asks about it at the Daily Scrum, finds the blocker, and helps by pairing the owner with a teammate or splitting the task. If it is still stuck after 2 days, the Product Owner decides whether to reduce the scope.
+   The Scrum Master asks about it at the Daily Scrum, finds the blocker, and helps by pairing the owner with a teammate or splitting the task. If it is still stuck after 2 days, the Product Owner decides whether to reduce the scope.

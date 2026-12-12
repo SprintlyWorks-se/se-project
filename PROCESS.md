@@ -52,7 +52,7 @@ Risk the AI missed: Unsupported or oversized uploaded files may fail to process 
 | 5 | Organizers or attendees may prefer Google Forms or spreadsheets | Agree | These tools are familiar and may already meet their basic needs. |
 | 6 | Scope creep: adding payment processing, chat, or other complex features | Agree | These features may increase development time and difficulty. |
 | 7 | Privacy of attendee names, email addresses, and attendance records | Agree | Personal information must be protected from unauthorized access. |
-| 8 | Poor internet connection or system unavailability during an event | Agree | Organizers may have difficulty accessing registration and attendance records. |
+| 8 | Poor internet connection or system unavailability during an event | Disagree |  Venue internet is outside our software's control, and school events are small, so expected load is low. We checked typical attendance and our hosting limits. |
 
 Risk the AI missed: Event cancellations or schedule changes may not reach registered attendees. Attendees may arrive based on outdated event information if changes are not communicated properly.
 
