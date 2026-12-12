@@ -1,6 +1,5 @@
 **SOFTWARE ENGINEERING LABORATORY · BSCS 3213L · WEEK 2**
 # Team SprintlyWorks-se
-# Lab 2: Form Your Team and Set Up Your Process
 
 **Due:** Thursday, 17 December 2026
 
@@ -20,11 +19,11 @@ Turn this week's lecture into practice. Your team will agree on how to work, set
 
 ## Team Working Agreement
 
-| Question | Team Answer |
-| :--- | :--- |
-| **Where do we talk?** | Messenger group chat for quick updates, Discord for voice/calls, and GitHub Issues for tasks |
-| **When do we meet?** | Daily Scrum on chat every day before 10:00 PM; sprint meetings on Discord |
-| **How fast do we reply?** | Within 30 minutes to 1 hour on weekdays |
-| **How do we decide?** | Discuss, then majority vote. The Product Owner breaks ties on priorities. |
-| **What if someone can't finish a task?** | Message the Scrum Master at least 2 days before the deadline |
-| **What if someone stops contributing?** | Team talks to them first, then tells the instructor |
+| Question | Our answer |
+|---|---|
+| Where do we talk? | Messenger group chat for quick updates, Discord for voice/calls, and GitHub issues for tasks |
+| When do we meet? | Daily Scrum on chat every day before 10:00 PM, sprint meetings on Discord |
+| How fast do we reply? | Within 30 mins to 1 hour on weekdays|
+| How do we decide? | Discuss, then majority vote. The Product Owner breaks ties on priorities. |
+| What if someone can't finish a task? | Tell the Scrum Master at least 2 days before the deadline |
+| What if someone stops contributing? | Team talks to them first, then tells the instructor |
