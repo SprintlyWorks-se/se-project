@@ -20,21 +20,25 @@ College exam takers preparing for quizzes, midterms and finals.
 ## Why it matters
 If students rely only on passive reading, they quickly forget key concepts come exam time.
 
-### Title: Idea 2: Group Project Task & Contribution Tracker
+### Title: Idea 2: Event Planning & Management System
 
 ## Problem
-It is often unclear who owns which part of a group project and whether any member is falling behind. Student teams struggle to coordinate shared deliverables and deadlines.
+Planning and managing events through separate spreadsheets, group chats, social media posts, online forms, and paper attendance sheets can cause confusion and errors. Event details and updates may be difficult to track, registrations can become duplicated or exceed venue capacity, and manual attendance checking can be slow. Organizers also lack one centralized place to monitor registrations, attendance, and event results.
 
 ## Users
-College student groups (3 to 6 members) working on capstone, thesis or laboratory projects.
+- Event organizers, such as school organization officers, committee heads, and event coordinators.
+- Attendees, such as students, school staff, and invited guests who want to discover and register for events.
+- System administrators who may oversee organizer accounts, event categories, and venue listings.
 
 ## Main features
-- Task assignment per member
-- Deadline reminders and status updates
-- Weekly contribution summary
+- Event creation and management, including descriptions, dates, schedules, venues, banners, and participant limits.
+- Event discovery and filtering by date, category, and registration availability.
+- Online registration with automatic capacity control to prevent sign-ups after an event is full.
+- Digital tickets with unique QR codes for attendee check-in and attendance recording.
+- Organizer dashboard showing registration counts, attendance, and downloadable reports.
 
 ## Why it matters
-If delays and uneven workload are not caught early, teams risk falling apart close to defense or final submission.
+A centralized system can reduce registration mistakes, prevent overbooking, and make event check-in faster. It also helps organizers monitor participation and use attendance reports when planning future events.
 
 ## Sprint 0 issues (label: sprint-0, status: To Do, assign to one member each)
 

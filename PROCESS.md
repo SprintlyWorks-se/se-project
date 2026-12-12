@@ -2,19 +2,19 @@
 
 ## Choosing a process
 
-| Question | Idea 1: Reviewer / Flashcard & Quiz Web App | Idea 2: Group Project Task & Contribution Tracker |
+| Question | Idea 1: Reviewer / Flashcard & Quiz Web App | Idea 2: Event Planning & Management System |
 |---|---|---|
-| Are requirements fixed and well understood? | Partly. Decks, flashcards, quizzes and a score tracker are clear, but how students like to study is not. | Partly. Tasks and deadlines are clear, but how teams want contributions measured is not. |
-| Could a failure harm people or break the law? | No physical harm. It stores accounts and study data, so it must follow RA 10173 (Data Privacy Act). Uploaded notes may raise copyright issues. | No physical harm. It records what each member did, so wrong data could be unfair to a member. It stores personal data, so RA 10173 applies. |
-| Will requirements change as users try it? | Yes. Students will ask for new study modes and ways to organize decks. | Yes. Groups will ask for different task views and different summaries. |
-| Can users give us feedback often? | Yes. Classmates preparing for exams are easy to reach. | Yes. Student groups, including our own, are easy to reach. |
+| Are requirements fixed and well understood? | Partly. Decks, flashcards, quizzes and a score tracker are clear, but how students like to study is not. | Partly. Event creation, registration, capacity limits, and check-in are clear, but organizers may have different requirements for event categories, updates, and reports. |
+| Could a failure harm people or break the law? | No physical harm. It stores accounts and study data, so it must follow RA 10173 (Data Privacy Act). Uploaded notes may raise copyright issues. | A system failure could cause registration errors, overbooking, or inaccurate attendance records, but it is unlikely to cause physical harm by itself. It may store names, contact details, and attendance records, so RA 10173 applies. |
+| Will requirements change as users try it? | Yes. Students will ask for new study modes and ways to organize decks. | Yes. Organizers may request different registration options, event categories, check-in methods, and report formats after trying the system. |
+| Can users give us feedback often? | Yes. Classmates preparing for exams are easy to reach. | Yes. Student organization officers, event committee members, and students who attend school events are accessible for feedback. |
 | Will it run as a live online service? | Yes. | Yes. |
 
 ## Our decision
 
 We will use: Scrum with DevOps habits, with 2-week sprints.
 
-Why it fits our project: Both ideas have changing requirements and users we can reach often, so short sprints with regular feedback fit better than a plan-driven model. Both are live online services that store personal data, so we will release small changes often, review every change before merging, and check privacy against RA 10173 before collecting real user data. For Idea 2, we will also check that the contribution summary is fair and shows its sources, since a wrong summary could hurt a member.
+Why it fits our project: Both ideas have requirements that may change as students try them, and we can reach potential users regularly for feedback. Scrum with 2-week sprints will let us improve the features based on user feedback, while DevOps habits such as testing and reviewing changes will help us catch problems early. For Idea 2, we will pay particular attention to registration accuracy, event capacity, QR-code check-in, and the privacy of attendee information.
 
 ## Sprint dates
 
@@ -44,14 +44,14 @@ Risk the AI missed (team adds at least one): ______________________
 
 | # | Risk (from AI) | Agree / Disagree / Unsure | Our reason |
 |---|---|---|---|
-| 1 | Members don't update their tasks, so the data is stale | | |
-| 2 | Contribution summary is unfair or misleading (counts tasks, not effort) | | |
-| 3 | Tracking individuals causes conflict or embarrassment in the group | | |
-| 4 | Groups prefer existing tools (Trello, Notion, GitHub Projects) | | |
-| 5 | Deadline reminders are complex (email, notifications, time zones) | | |
-| 6 | Scope creep: adding chat, file sharing and calendars | | |
-| 7 | Privacy of names, tasks and performance data (RA 10173) | | |
-| 8 | Schedule conflicts and uneven workload inside our own team | | |
+| 1 | Event details or schedules are entered incorrectly or are not updated when changes occur | | |
+| 2 | Registration records contain duplicate entries or inaccurate attendee information | | |
+| 3 | The system allows registrations beyond the event's participant or venue capacity | | |
+| 4 | QR-code tickets are duplicated, shared, or cannot be scanned during check-in | | |
+| 5 | Organizers and attendees do not consistently use the platform and continue relying on group chats or paper lists | | |
+| 6 | Scope creep: adding payment processing, chat, live notifications, or complex venue management | | |
+| 7 | Personal information and attendance records are exposed or accessed by unauthorized users (RA 10173) | | |
+| 8 | The system becomes slow or unavailable during periods of heavy registration or event check-in | | |
 
 Risk the AI missed (team adds at least one): ______________________
 

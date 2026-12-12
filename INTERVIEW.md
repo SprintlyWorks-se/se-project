@@ -12,9 +12,12 @@
 6. How would you like to organize your reviewers (by subject, topic, exam date)?
 7. What would you want to see after a practice session (score, weak topics, time)?
 
-## For Idea 2: Group Project Task & Contribution Tracker
-8. How does your group currently divide tasks and keep track of deadlines?
-9. Have you had a teammate who fell behind? How did your group find out, and when?
-10. What tools does your group use now (chat, Google Docs, Trello, GitHub)? What do you like and dislike about them?
-11. Would you be comfortable with a weekly summary of who did what? Why or why not?
-12. What would make you trust such a summary as fair?
+## For Idea 2: Event Planning & Management System
+8. How do you currently plan, organize, or find out about school or community events?
+9. Where do you usually get event details such as the date, time, venue, registration link, and announcements?
+10. If you are an event organizer, what difficulties do you experience when managing registrations and keeping track of the number of attendees?
+11. If you are an attendee, what problems have you experienced when registering for an event or receiving updates about it?
+12. How do you currently record and verify attendance during an event?
+13. Have you experienced problems such as duplicate registrations, unclear confirmation, or an event reaching its capacity? Can you describe what happened?
+14. Would digital tickets or QR-code check-in make event registration and attendance easier for you? Why or why not?
+15. What information or features would you want an event management system to provide before, during, and after an event?
