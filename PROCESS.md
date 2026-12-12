@@ -17,7 +17,10 @@ We will use: Scrum with DevOps habits, with 2-week sprints.
 Why it fits our project: Both ideas have requirements that may change as students try them, and we can reach potential users regularly for feedback. Scrum with 2-week sprints will let us improve the features based on user feedback, while DevOps habits such as testing and reviewing changes will help us catch problems early. For Idea 2, we will pay particular attention to registration accuracy, event capacity, QR-code check-in, and the privacy of attendee information.
 
 ## Sprint dates
-
+- Sprint 0: Sat, Dec 10, 2026 to Thu, Dec 17, 2026 (setup, lab due Dec 17)
+- Break: Fri, Dec 18, 2026 to Sun, Jan 3, 2027 (no sprint)
+- Sprint 1: Mon, Jan 4, 2027 to Sat, Jan 16, 2027 (2 weeks)
+- Sprint 2: Mon, Jan 18, 2027 to Sat, Jan 30, 2027 (2 weeks)
 
 ## Risk review
 
