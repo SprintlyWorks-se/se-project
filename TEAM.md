@@ -3,7 +3,6 @@
 # Lab 2: Form Your Team and Set Up Your Process
 
 **Due:** Thursday, 17 December 2026
-
 Turn this week's lecture into practice. Your team will agree on how to work, set up a shared repo and a Scrum board, and fill your first backlog.
 
 **Team name:** SprintlyWorks-se &nbsp;&nbsp;&nbsp;&nbsp; **Section:** 9413-AY226
