@@ -1,10 +1,7 @@
 # User Interview Questions
 
 ## Who we will interview
-| Name | Who they are | Idea | Date and time |
-|------|--------------|------|---------------|
-| <Name 1> | <who they are> | Both | <date, time> |
-| <Name 2> | <who they are> | Both | <date, time> |
+
 
 ## For Idea 1: Reviewer / Flashcard & Quiz Web App
 1. What are you studying for right now, and how do you usually prepare?
