@@ -1,4 +1,5 @@
-# Project Charter: <Project name>
+# Project Charter: SprintlyWorks: Event Planning & Management System
+
 ## Vision
 For <users> who <problem>, <product name> is a <type of app>
 that <key benefit>. Unlike <what they use today>, it <difference>.
