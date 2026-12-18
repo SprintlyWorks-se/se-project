@@ -14,6 +14,7 @@ Turn this week's lecture into practice. Your team will agree on how to work, set
 * Dichoso, Sophia Gwyneth (@SophiaGwyneth) - Product Owner, Sprint 1
 * Morante, Ron Zandro (@moranteronzandro) - Developer, Sprint 1
 * Parane, Jocelyn B. (@jocelynparane) - Scrum Master, Sprint 1
+* Fuaso, John Willford (@johnwillfordfuaso) - Developer, Sprint 1
 
 
 
