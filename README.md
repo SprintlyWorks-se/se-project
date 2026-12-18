@@ -21,7 +21,7 @@ See [TEAM.md](TEAM.md) for members, [PROCESS.md](PROCESS.md) for our process and
 
 - Product Owner: Sophia Gwyneth Dichoso
 - Scrum Master: Jocelyn Parane
-- Developers: Leinad Dela Cruz, Ron Morante
+- Developers: Leinad Dela Cruz, Ron Morante, Fuaso, John Willford
 
 Roles rotate every sprint: Jocelyn, then Ron, then Leinad, then Sophia, with the Scrum Master being the next person in the list.
 
