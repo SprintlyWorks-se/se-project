@@ -9,6 +9,7 @@
 - Dichoso, Sophia Gwyneth
 - Morante, Ron Zandro
 - Parane, Jocelyn B.
+- Fuaso, John Willford P.
 
 ---
 
