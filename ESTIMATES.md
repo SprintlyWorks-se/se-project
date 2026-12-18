@@ -20,18 +20,18 @@ Items where the first votes differed (at least 5). With 5 members, write 5 votes
 
 | Item | Title | Points |
 |------|-------|--------|
-| #<number> | Organizer can create an event | |
-| #<number> | User can sign up and log in and Organizer can edit or cancel an event | |
+| #<number> | Organizer can create an event | 3 |
+| #<number> | User can sign up and log in and Organizer can edit or cancel an event | 3 |
 | #<number> | Attendee can browse upcoming events | 2 |
-| #<number> | Attendee can filter events by date and category | |
-| #<number> | Organizer can set a maximum number of participants | |
-| #<number> | Attendee can register for an event | |
-| #<number> | Registration closes automatically when the event is full | |
-| #<number> | Attendee gets a QR code after registering | |
-| #<number> | Organizer can check in an attendee manually | |
-| #<number> | Organizer can see live registration count | |
-| #<number> | Organizer can export the attendee list as CSV | |
-| #<number> | User can view the system on mobile and desktop | |
+| #<number> | Attendee can filter events by date and category | 2 |
+| #<number> | Organizer can set a maximum number of participants | 3 |
+| #<number> | Attendee can register for an event | 3 |
+| #<number> | Registration closes automatically when the event is full | 5 |
+| #<number> | Attendee gets a QR code after registering |  5 |
+| #<number> | Organizer can check in an attendee manually | 3 |
+| #<number> | Organizer can see live registration count | 2 |
+| #<number> | Organizer can export the attendee list as CSV | 2 |
+| #<number> | User can view the system on mobile and desktop | 3 |
 
 ## Open questions for the Product Owner
 
