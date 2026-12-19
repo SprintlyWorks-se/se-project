@@ -33,10 +33,6 @@ Items where the first votes differed (at least 5). With 5 members, write 5 votes
 | # 33 | Organizer can export the attendee list as CSV | 2 |
 | # 34 | User can view the system on mobile and desktop | 3 |
 
-## Open questions for the Product Owner
-
-- <questions the team could not settle; when votes cannot agree, take the higher number for now and write the question here>
-
 ## AI comparison
 
 (Part 7: fill this in after planning poker is finished and the AI has estimated at least 8 items, including the reference item.)
