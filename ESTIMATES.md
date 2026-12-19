@@ -10,11 +10,11 @@ Items where the first votes differed (at least 5). With 5 members, write 5 votes
 
 | Item | First votes | Final | What the discussion uncovered |
 |------|-------------|-------|-------------------------------|
-| #<number> | 3, 3, 8, 5, 3 | 5 | <what the team learned, e.g. "Forgot that duplicate registrations must be blocked"> |
-| #<number> | | | |
-| #<number> | | | |
-| #<number> | | | |
-| #<number> | | | |
+| #<1> | 3, 3, 8, 5, 3 | 5 | <what the team learned, e.g. "Forgot that duplicate registrations must be blocked"> |
+| #<2> | 2, 2, 2, 2, 3 | 2 | |
+| #<3> | 3, 3, 3, 3, 5 | 3 | |
+| #<4> | 3, 3, 3, 2, 5 | 3 | |
+| #<5> | 3, 3, 3, 2, 2 | 3 | |
 
 ## Final estimates (all backlog items)
 
