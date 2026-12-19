@@ -39,18 +39,18 @@ The AI estimated all 12 items on its own, without seeing the team's points. It u
 
 | Item | Team | AI | Who is closer, and why? |
 |------|------|----|-------------------------|
-| #25 Attendee can browse upcoming events | 2 | 2 | Same (reference item). Both of us anchored on one list page with a simple query and event cards. |
-| #23 Organizer can create an event | 3 | 3 | Same. A form, validation (past dates, missing venue) and saving to the database is about 1.5x the reference. |
-| #24 Sign up/log in and edit/cancel an event | 3 | 5 | AI is closer. This bundles two features: authentication (password hashing, sessions, RA 10173) and an edit/cancel flow. Our own poker log shows that edit/cancel and auth wiring pushed the create-event estimate up, so 3 looks low. |
-| #26 Filter events by date and category | 2 | 3 | Team is closer. The filter reuses the browse page and query from #25, so most of the work is already done. The AI counted it as a separate piece of work. |
-| #27 Set a maximum number of participants | 3 | 2 | Team is closer. The AI treated it as one extra form field. The team found an open question (optional limit, or specific participants?), and the limit also has to connect to registration and #29. |
-| #28 Attendee can register for an event | 3 | 3 | Same. Needs a logged-in user, a duplicate check and a capacity check. |
-| #29 Registration closes when the event is full | 5 | 5 | Same. Both of us counted the "last seat" case (two people registering at once) from the risk table. |
-| #30 Attendee gets a QR code after registering | 5 | 5 | Same. Needs unique tokens, QR generation and a place to show or send the code. |
-| #31 Organizer can check in an attendee manually | 3 | 3 | Same. A list with a check-in button, plus undo and the wrong-attendee protection from the risk table. |
-| #32 Organizer can see live registration count | 2 | 3 | Team is closer. A count query is small. The AI added extra time for the "live" refresh, but simple polling or a page refresh is enough for this sprint. |
-| #33 Export the attendee list as CSV | 2 | 2 | Same. One query written out to a CSV file, plus organizer-only access. |
-| #34 View the system on mobile and desktop | 3 | 5 | Team is closer, as long as a responsive CSS framework is used from the start. The AI assumed every page would need separate mobile fixes and testing. |
+| 1. #23 Organizer can create an event | 3 | 3 | Same. A form, validation (past dates, missing venue) and saving to the database is about 1.5x the reference. |
+| 2. #24 Sign up/log in and edit/cancel an event | 3 | 5 | AI is closer. This bundles two features: authentication (password hashing, sessions, RA 10173) and an edit/cancel flow. Our own poker log shows that edit/cancel and auth wiring pushed the create-event estimate up, so 3 looks low. |
+| 3. #25 Attendee can browse upcoming events (reference) | 2 | 2 | Same (reference item). Both of us anchored on one list page with a simple query and event cards. |
+| 4. #26 Filter events by date and category | 2 | 3 | Team is closer. The filter reuses the browse page and query from #25, so most of the work is already done. The AI counted it as a separate piece of work. |
+| 5. #27 Set a maximum number of participants | 3 | 2 | Team is closer. The AI treated it as one extra form field. The team found an open question (optional limit, or specific participants?), and the limit also has to connect to registration and #29. |
+| 6. #28 Attendee can register for an event | 3 | 3 | Same. Needs a logged-in user, a duplicate check and a capacity check. |
+| 7. #29 Registration closes when the event is full | 5 | 5 | Same. Both of us counted the "last seat" case (two people registering at once) from the risk table. |
+| 8. #30 Attendee gets a QR code after registering | 5 | 5 | Same. Needs unique tokens, QR generation and a place to show or send the code. |
+| 9. #31 Organizer can check in an attendee manually | 3 | 3 | Same. A list with a check-in button, plus undo and the wrong-attendee protection from the risk table. |
+| 10. #32 Organizer can see live registration count | 2 | 3 | Team is closer. A count query is small. The AI added extra time for the "live" refresh, but simple polling or a page refresh is enough for this sprint. |
+| 11. #33 Export the attendee list as CSV | 2 | 2 | Same. One query written out to a CSV file, plus organizer-only access. |
+| 12. #34 View the system on mobile and desktop | 3 | 5 | Team is closer, as long as a responsive CSS framework is used from the start. The AI assumed every page would need separate mobile fixes and testing. |
 
 ### 3 biggest gaps
 
