@@ -1,7 +1,7 @@
 # Risk Register
 
 Event Planning & Management System — BSCS 3213L · Lab 3 · Part 5  
-Scale: L (likelihood) and I (impact) are 1 to 3. Score = L × I. Built from the risk review in PROCESS.md (Lab 2).
+Scale: L (likelihood) and I (impact) are 1 to 3. Score = L × I. 
 
 | # | Risk | Type | L | I | Score | Response | Owner | Warning sign |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
