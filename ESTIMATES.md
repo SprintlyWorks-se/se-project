@@ -54,10 +54,10 @@ The AI estimated all 12 items on its own, without seeing the team's points. It u
 
 ### 3 biggest gaps
 
-1. #24 (team 3, AI 5): Our team may have missed that sign-up/log-in and edit/cancel are two separate features in one item. The AI does not know whether we use a ready-made auth library, which would make the login part smaller.
-2. #34 (team 3, AI 5): The AI missed that our team can cut the work by picking one responsive CSS framework at the start of the sprint. It also reminds us that responsive design touches every page, so we must test each screen on a phone.
-3. #27 (team 3, AI 2): The AI missed the open question we raised in planning poker (optional limit, or specific participants?) and that the limit connects to the create form, registration and #29. The AI's lower number would risk under-planning those links.
+1. <Item>: <1 to 2 sentences. What did the AI miss about our team, tools or users? Or what did our team miss?>
+2. <Item>: <explanation>
+3. <Item>: <explanation>
 
 ### Changes after comparing
 
-- We changed #24 from 3 to 5 points. The AI's reasoning matched our own poker log: auth plus edit/cancel is more than one 3-point task. We kept all other estimates, because the AI was within 1 point on the rest and our team knows our skills, tools and open questions better. Updated the board and the total in SPRINT1.md from 36 to 38 points.
+- <Which estimates did we change and why? If none, write "No changes" and say why. If changed, update the board and the points and total in SPRINT1.md.>
