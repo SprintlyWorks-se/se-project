@@ -1,6 +1,6 @@
 # Estimates
 
-Reference item: #<number> Attendee can browse upcoming events = 2 points
+Reference item: #25 Attendee can browse upcoming events = 2 points
 
 Scale used: 1, 2, 3, 5, 8, 13, 21. Any item that ends at 13 or more is split into smaller items.
 
@@ -35,18 +35,29 @@ Items where the first votes differed (at least 5). With 5 members, write 5 votes
 
 ## AI comparison
 
-(Part 7: fill this in after planning poker is finished and the AI has estimated at least 8 items, including the reference item.)
+The AI estimated all 12 items on its own, without seeing the team's points. It used the same reference item (#25 = 2 points) and the same scale (1, 2, 3, 5, 8, 13, 21).
 
 | Item | Team | AI | Who is closer, and why? |
 |------|------|----|-------------------------|
-| #<number> | | | |
+| #25 Attendee can browse upcoming events | 2 | 2 | Same (reference item). Both of us anchored on one list page with a simple query and event cards. |
+| #23 Organizer can create an event | 3 | 3 | Same. A form, validation (past dates, missing venue) and saving to the database is about 1.5x the reference. |
+| #24 Sign up/log in and edit/cancel an event | 3 | 5 | AI is closer. This bundles two features: authentication (password hashing, sessions, RA 10173) and an edit/cancel flow. Our own poker log shows that edit/cancel and auth wiring pushed the create-event estimate up, so 3 looks low. |
+| #26 Filter events by date and category | 2 | 3 | Team is closer. The filter reuses the browse page and query from #25, so most of the work is already done. The AI counted it as a separate piece of work. |
+| #27 Set a maximum number of participants | 3 | 2 | Team is closer. The AI treated it as one extra form field. The team found an open question (optional limit, or specific participants?), and the limit also has to connect to registration and #29. |
+| #28 Attendee can register for an event | 3 | 3 | Same. Needs a logged-in user, a duplicate check and a capacity check. |
+| #29 Registration closes when the event is full | 5 | 5 | Same. Both of us counted the "last seat" case (two people registering at once) from the risk table. |
+| #30 Attendee gets a QR code after registering | 5 | 5 | Same. Needs unique tokens, QR generation and a place to show or send the code. |
+| #31 Organizer can check in an attendee manually | 3 | 3 | Same. A list with a check-in button, plus undo and the wrong-attendee protection from the risk table. |
+| #32 Organizer can see live registration count | 2 | 3 | Team is closer. A count query is small. The AI added extra time for the "live" refresh, but simple polling or a page refresh is enough for this sprint. |
+| #33 Export the attendee list as CSV | 2 | 2 | Same. One query written out to a CSV file, plus organizer-only access. |
+| #34 View the system on mobile and desktop | 3 | 5 | Team is closer, as long as a responsive CSS framework is used from the start. The AI assumed every page would need separate mobile fixes and testing. |
 
 ### 3 biggest gaps
 
-1. <Item>: <1 to 2 sentences. What did the AI miss about our team, tools or users? Or what did our team miss?>
-2. <Item>: <explanation>
-3. <Item>: <explanation>
+1. #24 (team 3, AI 5): Our team may have missed that sign-up/log-in and edit/cancel are two separate features in one item. The AI does not know whether we use a ready-made auth library, which would make the login part smaller.
+2. #34 (team 3, AI 5): The AI missed that our team can cut the work by picking one responsive CSS framework at the start of the sprint. It also reminds us that responsive design touches every page, so we must test each screen on a phone.
+3. #27 (team 3, AI 2): The AI missed the open question we raised in planning poker (optional limit, or specific participants?) and that the limit connects to the create form, registration and #29. The AI's lower number would risk under-planning those links.
 
 ### Changes after comparing
 
-- <Which estimates did we change and why? If none, write "No changes" and say why. If changed, update the board and the points and total in SPRINT1.md.>
+- We changed #24 from 3 to 5 points. The AI's reasoning matched our own poker log: auth plus edit/cancel is more than one 3-point task. We kept all other estimates, because the AI was within 1 point on the rest and our team knows our skills, tools and open questions better. Updated the board and the total in SPRINT1.md from 36 to 38 points.
