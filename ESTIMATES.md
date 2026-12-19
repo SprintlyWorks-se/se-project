@@ -54,10 +54,12 @@ The AI estimated all 12 items on its own, without seeing the team's points. It u
 
 ### 3 biggest gaps
 
-1. <Item>: <1 to 2 sentences. What did the AI miss about our team, tools or users? Or what did our team miss?>
-2. <Item>: <explanation>
-3. <Item>: <explanation>
+1. **#24 Sign up/log in and edit/cancel an event:** The AI estimated 5 points while our team estimated 3. The AI considered the additional work involved in authentication and event editing/cancellation, which our team may have underestimated.
+
+2. **#34 View the system on mobile and desktop:** The AI estimated 5 points while our team estimated 3. The AI may have overestimated the work because our team expects to use responsive layouts instead of creating separate versions for mobile and desktop.
+
+3. **#26 Filter events by date and category:** The AI estimated 3 points while our team estimated 2. The AI may have counted filtering as separate work, while our team expects to reuse the existing event-browsing page and query.
 
 ### Changes after comparing
 
-- <Which estimates did we change and why? If none, write "No changes" and say why. If changed, update the board and the points and total in SPRINT1.md.>
+- No changes. We decided to keep our current estimates because they are based on our team's understanding of the project requirements and available tools. However, we will clarify the scope of #24 before deciding if its estimate needs to change.
