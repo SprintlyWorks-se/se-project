@@ -18,7 +18,7 @@ Sprint Goal: By the end of Sprint 1, organizers can sign up, log in and create a
 | Attendee can browse upcoming events | 2 | Leinad |
 | Attendee can register for an event | 3 | Ron |
 | User can view the system on mobile and desktop | 3 | Ford |
-Total points: 14
+Total points: | 14 |
 
 ## Risks to watch this sprint
 - Risk #8 from RISK.md: Passwords, API keys or real personal data pushed to the public repo. It has the top score (9), and sign-up/login means we handle passwords from day one. Secrets go in `.env`, which is in `.gitignore`.
