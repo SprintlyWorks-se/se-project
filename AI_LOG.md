@@ -5,9 +5,9 @@
 **Rule from our Definition of Done:** every use of AI is recorded here.
 
 **Members:**
-- Dela Cruz, Leinad Clark
-- Dichoso, Sophia Gwyneth
-- Morante, Ron Zandro
+- Dela Cruz, Leinad Clark M.
+- Dichoso, Sophia Gwyneth T.
+- Morante, Ron Zandro Y.
 - Parane, Jocelyn B.
 - Fuaso, John Willford P.
 

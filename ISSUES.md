@@ -44,8 +44,8 @@ A centralized system can reduce registration mistakes, prevent overbooking, and 
 
 | Issue title | Suggested assignee | Done when |
 |---|---|---|
-| Choose our project idea | Ron | Team votes, and a comment on the winning idea issue says it was chosen |
-| Plan user interviews | Leinad | A list of 2 to 3 real users to interview, with names and when |
+| Choose our project idea | Ron Zandro | Team votes, and a comment on the winning idea issue says it was chosen |
+| Plan user interviews | Leinad Clark | A list of 2 to 3 real users to interview, with names and when |
 | Draft interview questions | Jocelyn | At least 8 questions saved in INTERVIEW.md |
-| Set sprint dates | Sophia | Start and end dates for every sprint written in PROCESS.md |
-| Set up repo, branch rules & CI | Fuaso |Repo initialized, .gitignore + README.md added, branch protection or basic lint/test workflow passes |
+| Set sprint dates | Sophia Gwyneth | Start and end dates for every sprint written in PROCESS.md |
+| Set up repo, branch rules & CI | John Willford |Repo initialized, .gitignore + README.md added, branch protection or basic lint/test workflow passes |
