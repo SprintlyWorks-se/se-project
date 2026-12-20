@@ -10,11 +10,11 @@ Items where the first votes differed (at least 5). With 5 members, write 5 votes
 
 | Item | First votes | Final | What the discussion uncovered |
 | --- | --- | --- | --- |
-| `#<18>` | 3, 3, 8, 5, 3 | 5 | Needs form validation (past dates, missing venue), edit/cancel flow, and database/auth wiring—explaining why the estimate moved up from 3 to 5. |
-| `#<19>` | 2, 2, 2, 2, 3 | 2 | Filter rules (date range, keyword, upcoming only), pagination/empty states. |
-| `#<20>` | 3, 3, 3, 3, 5 | 3 | Should it be optional, or do we need to assign specific participants? |
-| `#<21>` | 3, 3, 3, 2, 5 | 3 | Requires unique/signed QR tokens, duplicate-scan blocking, offline/low-light camera fallback, and manual check-in backup. |
-| `#<22>` | 3, 3, 3, 2, 2 | 3 | Needs clear definitions of registered vs. checked-in counts, CSV/PDF export formatting, and RA 10173 access limits per organizer. |
+| `#18` | 3, 3, 8, 5, 3 | 5 | Needs form validation (past dates, missing venue), edit/cancel flow, and database/auth wiring—explaining why the estimate moved up from 3 to 5. |
+| `#19` | 2, 2, 2, 2, 3 | 2 | Filter rules (date range, keyword, upcoming only), pagination/empty states. |
+| `#20` | 3, 3, 3, 3, 5 | 3 | Should it be optional, or do we need to assign specific participants? |
+| `#21` | 3, 3, 3, 2, 5 | 3 | Requires unique/signed QR tokens, duplicate-scan blocking, offline/low-light camera fallback, and manual check-in backup. |
+| `#22` | 3, 3, 3, 2, 2 | 3 | Needs clear definitions of registered vs. checked-in counts, CSV/PDF export formatting, and RA 10173 access limits per organizer. |
 
 ## Final estimates (all backlog items)
 

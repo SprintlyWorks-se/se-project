@@ -13,11 +13,11 @@ Sprint Goal: By the end of Sprint 1, organizers can sign up, log in and create a
 ## Items
 | Item | Points | Owner |
 |------|--------|-------|
-| User can sign up and log in | <n> | Sophia |
-| Organizer can create an event | <n> | Jocelyn |
-| Attendee can browse upcoming events | <n> | Leinad |
-| Attendee can register for an event | <n> | Ron |
-| User can view the system on mobile and desktop | <n> | Ford |
+| User can sign up and log in | 3 | Sophia |
+| Organizer can create an event | 3 | Jocelyn |
+| Attendee can browse upcoming events | 2 | Leinad |
+| Attendee can register for an event | 3 | Ron |
+| User can view the system on mobile and desktop | 3 | Ford |
 Total points: <sum>
 
 ## Risks to watch this sprint
