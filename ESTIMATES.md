@@ -4,6 +4,8 @@ Reference item: #25 Attendee can browse upcoming events = 2 points
 
 Scale used: 1, 2, 3, 5, 8, 13, 21. Any item that ends at 13 or more is split into smaller items.
 
+# Epics are not estimated
+
 ## Planning poker log
 
 Items where the first votes differed (at least 5). With 5 members, write 5 votes per row.
